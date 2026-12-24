@@ -252,6 +252,10 @@ ppt-forge/
 └── out/                      # 生成的截图、预览、pptx
 ```
 
+## 🏢 关于我们
+
+本技能由 **北京盖亚启悦信息科技有限公司** 开发并维护。
+
 ## 📜 版权与许可
 
 - HTML → PPTX 转换引擎 vendored 自 [**花叔 huashu-design**](https://github.com/alchaincyf/huashu-design)（作者 alchaincyf，**MIT 许可**），署名保留在 `scripts/` 中。
