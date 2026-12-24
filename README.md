@@ -4,6 +4,8 @@
 
 **PPT Forge** is an AI-agent skill that turns a plain-language brief (topic, page count, style) into a polished, fully **editable** PowerPoint deck. It follows a proven workflow: **HTML mockups first → one-click export to native .pptx** — so you can preview in a browser and edit everything in PowerPoint/WPS.
 
+Built on **10+ years of hands-on PowerPoint experience** — the author has long delivered presentation page design, book publishing and training courses. This skill distills that real-world expertise into reusable design standards and templates, so AI-generated decks meet professional standards.
+
 Built for Claude Code, Codex, Hermes Agent and other mainstream AI agents.
 
 ## ✨ Features
@@ -256,7 +258,7 @@ ppt-forge/
 
 ## 🏢 About Us
 
-This skill is developed and maintained by **Beijing GaiaCheery Information & Technology Co., Ltd.**
+This skill is developed and maintained by **Beijing GaiaCheery Information & Technology Co., Ltd.** Its design standards and templates distill the author's 10+ years of hands-on experience in presentation page design, book publishing and training.
 
 ![Company](assets/company-logo.png)
 
