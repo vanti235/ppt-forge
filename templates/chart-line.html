@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 960pt; height: 540pt;
+    background: #FFFFFF;
+    overflow: hidden;
+    font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+    color: #1A1A1A;
+  }
+</style>
+</head>
+<body>
+  <!-- 页面标题区 -->
+  <div style="position: absolute; top: 60pt; left: 80pt; width: 780pt;">
+    <h1 style="font-size: 30pt; font-weight: 700;">用户规模增长趋势</h1>
+    <div style="margin-top: 12pt; width: 60pt; height: 5pt; background: #ED7D31;"></div>
+    <p style="font-size: 14pt; color: #8C8C8C; margin-top: 10pt;">2026 年各月活跃用户（万）</p>
+  </div>
+
+  <!-- 左侧文字要点 -->
+  <div style="position: absolute; top: 170pt; left: 80pt; width: 360pt;">
+    <h2 style="font-size: 20pt; font-weight: 700; color: #1F3864;">趋势解读</h2>
+    <p style="font-size: 14pt; color: #404040; line-height: 1.7; margin-top: 14pt;">全年活跃用户保持稳健增长，下半年增速加快，主要由内容种草与渠道投放放量驱动。</p>
+    <ul style="font-size: 14pt; color: #404040; line-height: 2; padding-left: 22pt; list-style: disc; margin-top: 18pt;">
+      <li>上半年月均增长 8%</li>
+      <li>下半年月均增长 12%</li>
+      <li>全年活跃用户突破 500 万</li>
+    </ul>
+    <p style="font-size: 12pt; color: #8C8C8C; margin-top: 18pt;">注：折线图为代码渲染的高清图，数据更新需重新生成。</p>
+  </div>
+
+  <!-- 右侧折线图（代码渲染 PNG） -->
+  <img src="../assets/examples/chart-line.png"
+       style="position: absolute; top: 150pt; right: 90pt; width: 440pt; height: 275pt;" />
+</body>
+</html>

@@ -1,0 +1,143 @@
+# PPT Forge
+
+> 用 AI 快速生成专业商务 PPT，无需设计功底。
+
+**PPT Forge** 是一个 AI Agent 技能，把一句需求（主题、页数、风格）变成一份专业、**完全可编辑**的 PowerPoint 成品。核心路径与花叔 Design 项目一致：**先做 HTML 演示版 → 一键导出原生可编辑 .pptx**——浏览器里先看效果，PowerPoint/WPS 里改文字、调颜色、换图片，全都可以直接改。
+
+适用于 Claude Code、Codex、Hermes Agent 等主流 AI Agent。
+
+## ✨ 核心特性
+
+- **默认就专业**——从 2000+ 页版式库中提炼的排版规律：字号层级、配色体系、元素间距、网格布局，拿来即用。
+- **原生可编辑成品**——导出的 .pptx 里是真实文本框、形状和原生柱状图，不是一张图片。改文字、换颜色、拖动元素，在 PowerPoint 里都能直接操作。
+- **HTML 先行的工作流**——设计决策发生在成本极低的 HTML 样张上。先出 2-3 页样张确认方向，再批量制作，避免返工。
+- **多风格变体**——三套预设色板（商务蓝、深蓝金、活力红蓝）+ 多种布局变体，随时切换。
+- **代码渲染图形**——图表、图标、装饰元素全部用代码（HTML/SVG）渲染，默认零成本、可复现，不调用图片生成 API。
+- **可选生图**——第三方图片生成 API 仅在用户明确要求时启用，且需先确认。
+
+## 📦 支持的页面类型
+
+| 类别 | 页面 |
+|---|---|
+| 结构页 | 封面、目录、过渡页、结束页 |
+| 文本图片排版 | 1–10 项（左文右图、卡片网格、编号要点列表等） |
+| 图表类 | 柱状图（原生可编辑）、饼图、折线图 |
+
+## 🖼️ 示例（均为本 skill 实拍生成）
+
+**封面页**
+
+![封面页](assets/examples/01-cover.png)
+
+**目录页**
+
+![目录页](assets/examples/02-toc.png)
+
+**过渡页**
+
+![过渡页](assets/examples/03-divider.png)
+
+**文本图片排版**
+
+![文本图片排版](assets/examples/04-text-image.png)
+
+**结束页**
+
+![结束页](assets/examples/05-ending.png)
+
+**柱状图（原生可编辑）**
+
+![柱状图](assets/examples/06-chart-bar.png)
+
+另附完整 6 页示例成品：[`out/examples.pptx`](out/examples.pptx)。
+
+## 🚀 快速开始
+
+### 1. 环境准备
+
+需要 Node.js ≥ 18、Python 3 + `python-pptx`：
+
+```bash
+npm install
+npx playwright install chromium
+python -m pip install python-pptx
+node scripts/check_env.mjs   # 环境自检
+```
+
+### 2. 使用技能
+
+让加载了本技能的 AI Agent（Claude Code / Codex / Hermes Agent）帮你做 PPT，例如：
+
+> 帮我做一份 10 页的「2026 年度业务复盘」PPT，商务蓝风格，先出 2-3 页样张让我看方向
+
+Agent 会按以下流程执行：
+
+1. **提问**——收集主题、页数、风格偏好、品牌素材。
+2. **样张**——先做 2-3 页代表页（封面 + 内容 + 图表），截图展示。
+3. **确认**——等你确认布局、配色、字号方向后，才批量制作。
+4. **批量**——逐页制作，过程中可提供多风格变体。
+5. **交付**——导出可编辑 `.pptx` + HTML 预览版。
+
+## 🛠️ 命令速查
+
+| 命令 | 用途 |
+|---|---|
+| `node scripts/check_env.mjs` | 环境自检 |
+| `node scripts/shot_slides.mjs --slides <目录> --out <目录>` | HTML 页面 → PNG 截图（预览用） |
+| `node scripts/chart_png.mjs --data <数据.json> --out <输出.png>` | 饼图/折线图数据 → PNG |
+| `node scripts/make_preview_index.mjs --pages <目录> --out <目录>` | 生成浏览器预览索引页 |
+| `node scripts/make_placeholder_art.mjs --out assets/examples` | 生成商务占位图 |
+| `node scripts/export_deck_pptx.mjs --slides <目录> --out <deck.pptx>` | **HTML 目录 → 原生可编辑 .pptx** |
+| `python scripts/analyze_layout_lib.py --lib <目录> --out stats.json --sample 6` | 版式库统计分析 |
+
+## 📐 设计规范
+
+从 2000+ 页版式库（26 个文件）抽样统计提炼：
+
+- **画布**：16:9，960×540pt（对应 PowerPoint `LAYOUT_WIDE`）。
+- **字体**：中文首选微软雅黑（版式库绝对主力），英文/数字用 Arial。
+- **字号层级**：展示 48–72pt → 标题 24–32pt → 小节 18–24pt → 正文 **14–16pt** → 标签 10–12pt。
+- **配色**：蓝色系为主、红色强调（60-30-10 原则），三套预设色板。
+- **布局**：封面/过渡页全出血背景，内容页 80pt 边距，1–10 项卡片网格。
+
+完整规则见 [`references/style-system.md`](references/style-system.md) 与 [`references/page-types.md`](references/page-types.md)。
+
+## ⚠️ 硬约束（HTML → PPTX）
+
+导出引擎（vendored 自 [花叔 huashu-design](https://github.com/alchaincyf/huashu-design)，MIT 许可）对每页 HTML 强制执行 4 条规则：
+
+1. **div 不直接躺文字**——所有文字必须包在 `<p>`、`<h1>`–`<h6>`、`<span>` 内。
+2. **无 CSS 渐变**——背景必须是纯色。
+3. **背景只挂 `<body>`**——不用容器做背景。
+4. **图片用 `<img>`**——不用 CSS 背景图、不用内联 SVG。
+
+违反任意一条，导出直接报错中止。详见 [`references/editable-pptx.md`](references/editable-pptx.md)。
+
+## 🧪 测试
+
+```bash
+node tests/test_convert.mjs        # HTML → PPTX 转换
+node tests/test_constraints.mjs    # 硬约束拦截
+python tests/test_pptx_content.py out/test.pptx   # 导出内容断言
+```
+
+## 📁 目录结构
+
+```
+ppt-forge/
+├── SKILL.md                  # 技能主文档
+├── README.md / README.zh-CN.md
+├── package.json
+├── scripts/                  # 工具脚本（导出、截图、图表、自检）
+├── templates/                # 页面模板（封面/目录/过渡/结束/图文1-10/图表）
+├── references/               # 设计规范、页面手册、工作流、约束、图表配方
+├── examples/                 # 示例 deck（HTML 源文件）
+├── assets/examples/          # 示例截图与占位图
+├── tests/                    # 转换与约束测试
+└── out/                      # 生成的截图、预览、pptx
+```
+
+## 📜 版权与许可
+
+- HTML → PPTX 转换引擎 vendored 自 [**花叔 huashu-design**](https://github.com/alchaincyf/huashu-design)（作者 alchaincyf，**MIT 许可**），署名保留在 `scripts/` 中。
+- 本技能以 **MIT 许可** 提供，详见 [`LICENSE`](LICENSE)。

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 960pt; height: 540pt;
+    background: #1F3864;
+    overflow: hidden;
+    font-family: "Microsoft YaHei", system-ui, sans-serif;
+  }
+</style>
+</head>
+<body>
+  <!-- 违反规则 1：div 里直接躺文字，应被 html2pptx 拒绝 -->
+  <div style="position: absolute; top: 180pt; left: 90pt; width: 780pt;">
+    裸文字没有包在 p/h 里
+  </div>
+</body>
+</html>

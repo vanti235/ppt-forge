@@ -1,0 +1,10 @@
+{
+  "name": "ppt-forge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Agent skill: one-sentence request -> professional editable business PPTX via HTML",
+  "dependencies": {
+    "pptxgenjs": "^3.12.0",
+    "playwright": "^1.49.0"
+  }
+}

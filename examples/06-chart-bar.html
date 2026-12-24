@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 960pt; height: 540pt;
+    background: #FFFFFF;
+    overflow: hidden;
+    font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+    color: #1A1A1A;
+  }
+</style>
+</head>
+<body>
+  <!-- 页面标题区 -->
+  <div style="position: absolute; top: 60pt; left: 80pt; width: 780pt;">
+    <h1 style="font-size: 30pt; font-weight: 700;">季度业绩对比</h1>
+    <div style="margin-top: 12pt; width: 60pt; height: 5pt; background: #ED7D31;"></div>
+    <p style="font-size: 14pt; color: #8C8C8C; margin-top: 10pt;">2025 与 2026 年各季度营收（万元）</p>
+  </div>
+
+  <!-- 图例 -->
+  <div style="position: absolute; top: 128pt; left: 640pt; display: flex; align-items: center;">
+    <div style="width: 14pt; height: 14pt; background: #1F3864; border-radius: 3pt;"></div>
+    <p style="font-size: 13pt; color: #404040; margin-left: 8pt;">2025 年</p>
+    <div style="width: 14pt; height: 14pt; background: #ED7D31; border-radius: 3pt; margin-left: 20pt;"></div>
+    <p style="font-size: 13pt; color: #404040; margin-left: 8pt;">2026 年</p>
+  </div>
+
+  <!-- Y 轴刻度 -->
+  <div style="position: absolute; top: 180pt; left: 80pt; width: 40pt;">
+    <p style="font-size: 12pt; color: #8C8C8C; text-align: right;">100</p>
+  </div>
+  <div style="position: absolute; top: 245pt; left: 80pt; width: 40pt;">
+    <p style="font-size: 12pt; color: #8C8C8C; text-align: right;">75</p>
+  </div>
+  <div style="position: absolute; top: 310pt; left: 80pt; width: 40pt;">
+    <p style="font-size: 12pt; color: #8C8C8C; text-align: right;">50</p>
+  </div>
+  <div style="position: absolute; top: 375pt; left: 80pt; width: 40pt;">
+    <p style="font-size: 12pt; color: #8C8C8C; text-align: right;">25</p>
+  </div>
+  <div style="position: absolute; top: 432pt; left: 80pt; width: 40pt;">
+    <p style="font-size: 12pt; color: #8C8C8C; text-align: right;">0</p>
+  </div>
+
+  <!-- 网格线（div 形状） -->
+  <div style="position: absolute; top: 180pt; left: 130pt; width: 730pt; height: 1pt; background: #E0E0E0;"></div>
+  <div style="position: absolute; top: 245pt; left: 130pt; width: 730pt; height: 1pt; background: #E0E0E0;"></div>
+  <div style="position: absolute; top: 310pt; left: 130pt; width: 730pt; height: 1pt; background: #E0E0E0;"></div>
+  <div style="position: absolute; top: 375pt; left: 130pt; width: 730pt; height: 1pt; background: #E0E0E0;"></div>
+  <div style="position: absolute; top: 432pt; left: 130pt; width: 730pt; height: 1pt; background: #B0B0B0;"></div>
+
+  <!-- Q1：2025=62 → 155pt, 2026=78 → 195pt; 组宽182.5, bar 宽50, 起始 x=130+37.5=167.5 -->
+  <div style="position: absolute; top: 432pt - 155pt; left: 167.5pt; width: 50pt; height: 155pt; background: #1F3864;"></div>
+  <div style="position: absolute; top: 432pt - 195pt; left: 227.5pt; width: 50pt; height: 195pt; background: #ED7D31;"></div>
+  <p style="position: absolute; top: 432pt - 155pt - 26pt; left: 167.5pt; width: 50pt; font-size: 12pt; color: #1F3864; text-align: center;">62</p>
+  <p style="position: absolute; top: 432pt - 195pt - 26pt; left: 227.5pt; width: 50pt; font-size: 12pt; color: #ED7D31; text-align: center;">78</p>
+
+  <!-- Q2：70/85 -->
+  <div style="position: absolute; top: 432pt - 175pt; left: 350pt; width: 50pt; height: 175pt; background: #1F3864;"></div>
+  <div style="position: absolute; top: 432pt - 212.5pt; left: 410pt; width: 50pt; height: 212.5pt; background: #ED7D31;"></div>
+  <p style="position: absolute; top: 432pt - 175pt - 26pt; left: 350pt; width: 50pt; font-size: 12pt; color: #1F3864; text-align: center;">70</p>
+  <p style="position: absolute; top: 432pt - 212.5pt - 26pt; left: 410pt; width: 50pt; font-size: 12pt; color: #ED7D31; text-align: center;">85</p>
+
+  <!-- Q3：75/92 -->
+  <div style="position: absolute; top: 432pt - 187.5pt; left: 532.5pt; width: 50pt; height: 187.5pt; background: #1F3864;"></div>
+  <div style="position: absolute; top: 432pt - 230pt; left: 592.5pt; width: 50pt; height: 230pt; background: #ED7D31;"></div>
+  <p style="position: absolute; top: 432pt - 187.5pt - 26pt; left: 532.5pt; width: 50pt; font-size: 12pt; color: #1F3864; text-align: center;">75</p>
+  <p style="position: absolute; top: 432pt - 230pt - 26pt; left: 592.5pt; width: 50pt; font-size: 12pt; color: #ED7D31; text-align: center;">92</p>
+
+  <!-- Q4：88/96 -->
+  <div style="position: absolute; top: 432pt - 220pt; left: 715pt; width: 50pt; height: 220pt; background: #1F3864;"></div>
+  <div style="position: absolute; top: 432pt - 240pt; left: 775pt; width: 50pt; height: 240pt; background: #ED7D31;"></div>
+  <p style="position: absolute; top: 432pt - 220pt - 26pt; left: 715pt; width: 50pt; font-size: 12pt; color: #1F3864; text-align: center;">88</p>
+  <p style="position: absolute; top: 432pt - 240pt - 26pt; left: 775pt; width: 50pt; font-size: 12pt; color: #ED7D31; text-align: center;">96</p>
+
+  <!-- X 轴分类标签 -->
+  <div style="position: absolute; top: 445pt; left: 130pt; width: 182.5pt; text-align: center;">
+    <p style="font-size: 13pt; color: #404040;">Q1</p>
+  </div>
+  <div style="position: absolute; top: 445pt; left: 312.5pt; width: 182.5pt; text-align: center;">
+    <p style="font-size: 13pt; color: #404040;">Q2</p>
+  </div>
+  <div style="position: absolute; top: 445pt; left: 495pt; width: 182.5pt; text-align: center;">
+    <p style="font-size: 13pt; color: #404040;">Q3</p>
+  </div>
+  <div style="position: absolute; top: 445pt; left: 677.5pt; width: 182.5pt; text-align: center;">
+    <p style="font-size: 13pt; color: #404040;">Q4</p>
+  </div>
+
+  <!-- 底部注释 -->
+  <div style="position: absolute; bottom: 40pt; left: 80pt;">
+    <p style="font-size: 11pt; color: #8C8C8C;">数据来源：公司经营报表 · 2026 年各季度累计口径</p>
+  </div>
+</body>
+</html>
