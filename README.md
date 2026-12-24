@@ -129,53 +129,40 @@ After batch production starts, you can still ask for variants (e.g. "give me the
 
 **Brand colors always win.** If you provide brand colors or a logo, the skill uses your brand palette and it takes priority over the presets. If you're unsure, say "不确定" — the agent defaults to Business Blue and shows you samples to decide from.
 
-## 🏢 Using your company template
+## 📥 Inputs: company template + Word + Excel (one command)
 
-**Yes — you can use your company's own template.** The skill can't import a `.pptx` master directly (it builds decks from HTML), but it reproduces your company's look in two ways:
+Hand over your company template, a Word document and/or an Excel file — **process them all at once**, no separate steps. The unified entry point outputs a single `inputs.json` that the agent reads to get every asset:
+
+```bash
+python scripts/process_inputs.py \
+    --pptx "公司模板.pptx" \
+    --docx "报告.docx" \
+    --xlsx "数据.xlsx" \
+    --out inputs.json \
+    --assets-out assets/brand
+```
+
+- Any parameter can be omitted — only the inputs you provide are processed (passing none of them errors out).
+- `inputs.json` has three parts (only what you gave): `brand` (colors/fonts/logo from `--pptx`), `word` (sections & key arguments from `--docx`), `excel` (chart data from `--xlsx`, bar/pie/line auto-detected).
+- The agent then applies brand elements to the templates, turns Word sections into the deck outline, and renders Excel data as charts — all in one pass.
+
+**The skill can't import a `.pptx` master directly** (it builds decks from HTML). Two ways to get your company's look:
 
 **Option A (recommended): extract brand elements and apply them everywhere**
 
-1. Extract brand colors, fonts and logo from your company template in one command:
-
-```bash
-python scripts/extract_brand.py --pptx "公司模板.pptx" --out brand.json --assets-out assets/brand
-```
-
-It reads the theme color palette (12 colors), title/body fonts, and auto-picks a web-friendly logo (PNG/JPG; EMF/WMF files get a warning to convert first).
-
-2. Hand the resulting `brand.json` (or just tell the agent your brand colors) to the skill. All templates render in your brand palette.
-3. The exported `.pptx` is fully your company's style — and every element stays natively editable.
+The `brand` part of `inputs.json` carries the theme color palette (12 colors), title/body fonts, and an auto-picked web-friendly logo (PNG/JPG; EMF/WMF files get a warning to convert first). Hand the resulting `inputs.json` (or just tell the agent your brand colors) to the skill. All templates render in your brand palette, and the exported `.pptx` is fully your company's style — every element stays natively editable.
 
 **Option B: apply your master after export**
 
 The exported `.pptx` contains native objects, so in PowerPoint/WPS you can "Reuse Template" / apply your company master — content stays editable. Best when your company enforces strict layout rules (fixed footers, page numbers, logo placement).
 
-The agent will also ask for brand assets during the initial questions — if you have a template file or brand colors, just mention them.
+**Word extraction logic**: document title, section structure (heading levels) and **key arguments** — bold text, list items, short paragraphs (long paragraphs condensed to their first sentence). Output carries `sections` (chapters + points) and `highlights` (top arguments); the agent turns them into divider pages, content pages and charts.
 
-## 📄 Word & Excel input
-
-You can hand over a Word document and/or an Excel file directly — no manual copying needed.
-
-**Word document → key points**
-
-```bash
-python scripts/extract_word.py --docx "报告.docx" --out word-points.json
-```
-
-- Extracts the document title, section structure (heading levels) and **key arguments**: bold text, list items, and short paragraphs (long paragraphs are condensed to their first sentence).
-- Output `word-points.json` carries `sections` (chapters + points) and `highlights` (top arguments) — the agent turns them into divider pages, content pages and charts.
-
-**Excel file → charts**
-
-```bash
-python scripts/extract_excel.py --xlsx "数据.xlsx" --out charts.json
-```
-
-- Auto-detects each sheet's header row and data area: first column = labels, remaining columns = data series.
-- **Auto-picks the chart type**: multiple series → bar; single series with time labels → line; single share/percentage data → pie.
-- The output is directly compatible with `chart_png.mjs` — rendered to PNG and inserted into chart templates.
+**Excel extraction logic**: auto-detects each sheet's header row and data area (first column = labels, remaining columns = series); **auto-picks the chart type** — multiple series → bar, single series with time labels → line, single share/percentage data → pie. The output is directly compatible with `chart_png.mjs` and is rendered to PNG for the chart templates.
 
 **Combine them**: Word supplies the narrative structure, Excel supplies the data. Give both at once and the agent splits the work — Word's sections become the deck outline, Excel's sheets become the chart pages.
+
+The agent will also ask for brand assets during the initial questions — if you have a template file or brand colors, just mention them.
 
 ## 🚀 Quick start
 
@@ -215,9 +202,10 @@ The agent will:
 | `node scripts/make_placeholder_art.mjs --out assets/examples` | Generate business placeholder images |
 | `node scripts/export_deck_pptx.mjs --slides <dir> --out <deck.pptx>` | **Export HTML slides to native editable .pptx** |
 | `python scripts/analyze_layout_lib.py --lib <dir> --out stats.json --sample 6` | Analyze a layout library for design stats |
-| `python scripts/extract_brand.py --pptx <template.pptx> --out brand.json [--assets-out assets/brand]` | Extract brand colors/fonts/logo from a company .pptx template |
-| `python scripts/extract_word.py --docx <doc.docx> --out word-points.json` | Extract section structure & key points from a Word document |
-| `python scripts/extract_excel.py --xlsx <data.xlsx> --out charts.json` | Extract data from Excel and generate chart JSON (auto bar/pie/line) |
+| `python scripts/process_inputs.py --pptx <template.pptx> --docx <doc.docx> --xlsx <data.xlsx> --out inputs.json [--assets-out assets/brand]` | **Unified input entry**: company template + Word + Excel in one pass, outputs merged inputs.json |
+| `python scripts/extract_brand.py --pptx <template.pptx> --out brand.json [--assets-out assets/brand]` | Low-level: extract brand colors/fonts/logo from a company .pptx template |
+| `python scripts/extract_word.py --docx <doc.docx> --out word-points.json` | Low-level: extract section structure & key points from a Word document |
+| `python scripts/extract_excel.py --xlsx <data.xlsx> --out charts.json` | Low-level: extract data from Excel and generate chart JSON (auto bar/pie/line) |
 
 ## 📐 Design system
 

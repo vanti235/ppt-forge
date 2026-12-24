@@ -80,36 +80,22 @@
 2. **HTML 预览** —— 页面 HTML 或 `make_preview_index.mjs` 生成的预览索引页（浏览器查看）
 3. **一句话说明** —— 交付文件路径 + 页数 + 风格，如「已生成 10 页商务蓝 PPT，见 out/deck.pptx，可在浏览器打开 out/preview/index.html 预览」
 
-## 6. 公司模板 / 品牌元素
+## 6. 输入处理：公司模板 + Word + Excel（统一入口）
 
-用户有公司 .pptx 模板时，**不要**尝试直接导入模板文件（HTML→PPTX 路线不读母版）。用提取方式复用品牌元素：
+用户给的素材（公司模板 / Word / Excel）**一次处理**，不用分别跑多个脚本：
 
-1. 提取：`python scripts/extract_brand.py --pptx "公司模板.pptx" --out brand.json --assets-out assets/brand`
-2. 读取 brand.json：色板（强调色 1-6 等 12 项）、字体（majorFont/minorFont）、logo 图片。
-3. HTML 模板全部改用提取出的色值/字体；logo 用 `<img>` 引用 `assets/brand/` 下的复制件。
-4. 若提取的 logo 是 EMF/WMF（HTML 无法渲染），提醒用户用 --logo 指定 PNG/JPG，或先转 PNG。
+1. **统一提取**：`python scripts/process_inputs.py --pptx "公司模板.pptx" --docx "报告.docx" --xlsx "数据.xlsx" --out inputs.json --assets-out assets/brand`
+   - 任意参数可省略，只处理提供的输入。
+   - `inputs.json` 包含三部分（给什么才有什么）：`brand`（色板/字体/logo）、`word`（章节/论点）、`excel`（图表数据）。
+2. **读取 inputs.json，按以下规则落地**：
+   - **品牌元素（`brand`）**：色板/字体套用 HTML 模板全部颜色与字体；logo 用 `<img>` 引用 `assets/brand/` 下的复制件。若提取的 logo 是 EMF/WMF（HTML 无法渲染），提醒用户指定 PNG/JPG，或先转 PNG。用户只有品牌色值、没有模板文件时，直接按色值替换模板颜色即可，无需提取。
+   - **Word（`word`）**：`sections` 是章节结构（标题+要点），`highlights` 是强论点汇总。章节标题 → 过渡页（divider）；每章要点 → 图文页/编号列表页（text-image 1-10）；含数字的论点 → 图表页。
+   - **Excel（`excel`）**：每个 sheet 一张图表，类型自动判断（多系列→bar、时间序列→line、占比→pie）。拆出每个 chart 为单文件，跑 `chart_png.mjs` 渲染 PNG，插入对应图表模板（chart-bar/chart-pie/chart-line）。柱状图（bar）若需原生可编辑，改用 chart-bar.html 手写 div（数据量小时）。
+3. **注意**：提取结果只做内容素材，不改变设计规范——样式仍按用户确认的风格与品牌色执行。
 
-用户只有品牌色值、没有模板文件时，直接按色值替换模板中的颜色即可，无需提取。
+**不支持**直接把公司 .pptx 当基底导入（HTML→PPTX 路线不读母版）。除统一入口外，三个提取脚本（`extract_brand.py` / `extract_word.py` / `extract_excel.py`）也可单独使用，见 SKILL.md 命令表「底层」标注。
 
-## 7. Word / Excel 输入
-
-用户直接给 Word 文档或 Excel 文件时，先跑提取脚本，再按结果制作：
-
-**Word 文档**：
-1. `python scripts/extract_word.py --docx "文档.docx" --out word-points.json`
-2. 读取 word-points.json：`sections` 是章节结构（标题+要点），`highlights` 是强论点汇总。
-3. 章节标题 → 过渡页（divider）；每章要点 → 图文页/编号列表页（text-image 1-10）；含数字的论点 → 图表页。
-4. 用户同时给了 Excel 时，Word 只提供结构与文字，数据交给 Excel 提取结果。
-
-**Excel 文件**：
-1. `python scripts/extract_excel.py --xlsx "数据.xlsx" --out charts.json`
-2. 每个 sheet 一张图表，类型自动判断（多系列→bar、时间序列→line、占比→pie）。
-3. 拆出每个 chart 为单文件，跑 `chart_png.mjs` 渲染 PNG，插入对应图表模板（chart-bar/chart-pie/chart-line）。
-4. 柱状图（bar）若需原生可编辑，改用 chart-bar.html 手写 div（数据量小时）。
-
-**注意**：提取结果只做内容素材，不改变设计规范——样式仍按用户确认的风格与品牌色执行。
-
-## 8. 常见坑（务必避开）
+## 7. 常见坑（务必避开）
 
 - **别跳过样张确认直接批量做**——用户说「换个风格」时，批量重做的返工成本是样张阶段的 5 倍。
 - **别用 CSS 渐变/内联 SVG**——导出必失败，装饰一律纯色形状或代码渲染 PNG。
