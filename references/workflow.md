@@ -91,7 +91,25 @@
 
 用户只有品牌色值、没有模板文件时，直接按色值替换模板中的颜色即可，无需提取。
 
-## 7. 常见坑（务必避开）
+## 7. Word / Excel 输入
+
+用户直接给 Word 文档或 Excel 文件时，先跑提取脚本，再按结果制作：
+
+**Word 文档**：
+1. `python scripts/extract_word.py --docx "文档.docx" --out word-points.json`
+2. 读取 word-points.json：`sections` 是章节结构（标题+要点），`highlights` 是强论点汇总。
+3. 章节标题 → 过渡页（divider）；每章要点 → 图文页/编号列表页（text-image 1-10）；含数字的论点 → 图表页。
+4. 用户同时给了 Excel 时，Word 只提供结构与文字，数据交给 Excel 提取结果。
+
+**Excel 文件**：
+1. `python scripts/extract_excel.py --xlsx "数据.xlsx" --out charts.json`
+2. 每个 sheet 一张图表，类型自动判断（多系列→bar、时间序列→line、占比→pie）。
+3. 拆出每个 chart 为单文件，跑 `chart_png.mjs` 渲染 PNG，插入对应图表模板（chart-bar/chart-pie/chart-line）。
+4. 柱状图（bar）若需原生可编辑，改用 chart-bar.html 手写 div（数据量小时）。
+
+**注意**：提取结果只做内容素材，不改变设计规范——样式仍按用户确认的风格与品牌色执行。
+
+## 8. 常见坑（务必避开）
 
 - **别跳过样张确认直接批量做**——用户说「换个风格」时，批量重做的返工成本是样张阶段的 5 倍。
 - **别用 CSS 渐变/内联 SVG**——导出必失败，装饰一律纯色形状或代码渲染 PNG。

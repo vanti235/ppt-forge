@@ -150,6 +150,31 @@ python scripts/extract_brand.py --pptx "公司模板.pptx" --out brand.json --as
 
 此外，工作流第 1 步会主动询问品牌素材——你有公司模板或品牌色，直接说明即可。
 
+## 📄 Word / Excel 输入
+
+Word 文档和/或 Excel 文件可以直接给，**无需手动整理内容**。
+
+**Word 文档 → 论点结构**
+
+```bash
+python scripts/extract_word.py --docx "报告.docx" --out word-points.json
+```
+
+- 自动提取：文档标题、章节结构（标题层级）、**重要论点**（加粗文本、列表项、短段落；长段落取首句）。
+- 输出 `word-points.json`，含 `sections`（章节+要点）与 `highlights`（强论点汇总）——Agent 据此生成过渡页、内容页、图表页。
+
+**Excel 文件 → 图表数据**
+
+```bash
+python scripts/extract_excel.py --xlsx "数据.xlsx" --out charts.json
+```
+
+- 自动识别每个 sheet 的表头与数据区：第一列为标签，其余列为数据系列。
+- **自动判断图表类型**：多系列对比→柱状图；单系列且标签含时间→折线图；单系列且为占比→饼图。
+- 输出格式与 `chart_png.mjs` 完全兼容，直接渲染 PNG 插入图表模板。
+
+**组合使用**：Word 提供内容框架、Excel 提供数据，可同时给——Word 的章节做大纲结构，Excel 的 sheet 做图表页，Agent 自动分工。
+
 ## 🚀 快速开始
 
 ### 1. 环境准备
@@ -189,6 +214,8 @@ Agent 会按以下流程执行：
 | `node scripts/export_deck_pptx.mjs --slides <目录> --out <deck.pptx>` | **HTML 目录 → 原生可编辑 .pptx** |
 | `python scripts/analyze_layout_lib.py --lib <目录> --out stats.json --sample 6` | 版式库统计分析 |
 | `python scripts/extract_brand.py --pptx <公司模板.pptx> --out brand.json [--assets-out assets/brand]` | 从公司 .pptx 提取品牌色/字体/logo，套用公司风格 |
+| `python scripts/extract_word.py --docx <文档.docx> --out word-points.json` | 从 Word 文档提取章节结构与重要论点 |
+| `python scripts/extract_excel.py --xlsx <数据.xlsx> --out charts.json` | 从 Excel 提取数据并生成图表 JSON（自动判断 bar/pie/line） |
 
 ## 📐 设计规范
 

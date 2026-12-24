@@ -105,6 +105,32 @@ python scripts/extract_brand.py --pptx "公司模板.pptx" --out brand.json --as
 
 生成的 .pptx 是原生对象，用户可在 PowerPoint/WPS 中「重用模板」或套用公司母版，内容保持可编辑。适合公司对版式有严格规范（固定页脚、页码、logo 位置）的场景。
 
+## Word / Excel 输入
+
+用户直接给 Word 文档或 Excel 文件时，**无需手动整理内容**，用提取脚本直接接入：
+
+**Word 文档 → 论点结构**
+
+```bash
+python scripts/extract_word.py --docx "文档.docx" --out word-points.json
+```
+
+- 自动提取：文档标题、章节结构（标题层级）、**重要论点**（加粗文本、列表项、短段落，长段落取首句）。
+- 输出 `word-points.json`，包含 `sections`（章节+要点）和 `highlights`（强论点汇总）。
+- Agent 拿到后按 `page-types.md` 生成对应页面：章节标题→过渡页，要点→图文页/编号列表页，数据句→图表页。
+
+**Excel 文件 → 图表数据**
+
+```bash
+python scripts/extract_excel.py --xlsx "数据.xlsx" --out charts.json
+```
+
+- 自动识别每个 sheet 的表头与数据区，第一列为标签、其余列为数据系列。
+- **自动判断图表类型**：多系列对比→柱状图（bar）；单系列且标签含时间→折线图（line）；单系列且占比类→饼图（pie）。
+- 输出 `charts.json`，格式与 `chart_png.mjs` 完全兼容，直接渲染为 PNG 后插入图表模板。
+
+**组合使用**：Word 提供内容框架、Excel 提供数据，两者可同时给，Agent 自动分工——Word 的章节做结构，Excel 的 sheet 做图表页。
+
 ## 硬约束（违反直接报错，不产出 PPTX）
 
 HTML 必须遵守以下 4 条，这是 `scripts/html2pptx.js`（vendored，源自花叔 MIT 项目）的强制校验：
@@ -150,6 +176,8 @@ HTML 必须遵守以下 4 条，这是 `scripts/html2pptx.js`（vendored，源�
 | `node scripts/export_deck_pptx.mjs --slides <目录> --out <文件.pptx>` | **HTML 目录 → 原生可编辑 .pptx** |
 | `python scripts/analyze_layout_lib.py --lib <版式库目录> --out stats.json --sample 6` | 版式库统计（可复现设计依据） |
 | `python scripts/extract_brand.py --pptx <公司模板.pptx> --out brand.json [--assets-out assets/brand]` | 从公司 .pptx 提取品牌色/字体/logo，供套用公司风格 |
+| `python scripts/extract_word.py --docx <文档.docx> --out word-points.json` | 从 Word 文档提取章节结构与重要论点 |
+| `python scripts/extract_excel.py --xlsx <数据.xlsx> --out charts.json` | 从 Excel 提取数据并生成图表 JSON（自动判断 bar/pie/line） |
 
 ## 目录结构
 

@@ -152,6 +152,31 @@ The exported `.pptx` contains native objects, so in PowerPoint/WPS you can "Reus
 
 The agent will also ask for brand assets during the initial questions — if you have a template file or brand colors, just mention them.
 
+## 📄 Word & Excel input
+
+You can hand over a Word document and/or an Excel file directly — no manual copying needed.
+
+**Word document → key points**
+
+```bash
+python scripts/extract_word.py --docx "报告.docx" --out word-points.json
+```
+
+- Extracts the document title, section structure (heading levels) and **key arguments**: bold text, list items, and short paragraphs (long paragraphs are condensed to their first sentence).
+- Output `word-points.json` carries `sections` (chapters + points) and `highlights` (top arguments) — the agent turns them into divider pages, content pages and charts.
+
+**Excel file → charts**
+
+```bash
+python scripts/extract_excel.py --xlsx "数据.xlsx" --out charts.json
+```
+
+- Auto-detects each sheet's header row and data area: first column = labels, remaining columns = data series.
+- **Auto-picks the chart type**: multiple series → bar; single series with time labels → line; single share/percentage data → pie.
+- The output is directly compatible with `chart_png.mjs` — rendered to PNG and inserted into chart templates.
+
+**Combine them**: Word supplies the narrative structure, Excel supplies the data. Give both at once and the agent splits the work — Word's sections become the deck outline, Excel's sheets become the chart pages.
+
 ## 🚀 Quick start
 
 ### 1. Environment
@@ -191,6 +216,8 @@ The agent will:
 | `node scripts/export_deck_pptx.mjs --slides <dir> --out <deck.pptx>` | **Export HTML slides to native editable .pptx** |
 | `python scripts/analyze_layout_lib.py --lib <dir> --out stats.json --sample 6` | Analyze a layout library for design stats |
 | `python scripts/extract_brand.py --pptx <template.pptx> --out brand.json [--assets-out assets/brand]` | Extract brand colors/fonts/logo from a company .pptx template |
+| `python scripts/extract_word.py --docx <doc.docx> --out word-points.json` | Extract section structure & key points from a Word document |
+| `python scripts/extract_excel.py --xlsx <data.xlsx> --out charts.json` | Extract data from Excel and generate chart JSON (auto bar/pie/line) |
 
 ## 📐 Design system
 
