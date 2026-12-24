@@ -25,31 +25,107 @@
 
 ## 🖼️ 示例（均为本 skill 实拍生成）
 
+### 结构页
+
 **封面页**
 
-![封面页](assets/examples/01-cover.png)
+![封面页](assets/examples/demo/cover.png)
 
 **目录页**
 
-![目录页](assets/examples/02-toc.png)
+![目录页](assets/examples/demo/toc.png)
 
 **过渡页**
 
-![过渡页](assets/examples/03-divider.png)
-
-**文本图片排版**
-
-![文本图片排版](assets/examples/04-text-image.png)
+![过渡页](assets/examples/demo/divider.png)
 
 **结束页**
 
-![结束页](assets/examples/05-ending.png)
+![结束页](assets/examples/demo/ending.png)
+
+### 文本图片排版（1–10 项）
+
+**1 项 · 左文右大图**
+
+![图文1项](assets/examples/demo/text-image-1.png)
+
+**2 项 · 双栏卡片**
+
+![图文2项](assets/examples/demo/text-image-2.png)
+
+**3 项 · 三栏卡片**
+
+![图文3项](assets/examples/demo/text-image-3.png)
+
+**4 项 · 2×2 田字格**
+
+![图文4项](assets/examples/demo/text-image-4.png)
+
+**5 项 · 左文右编号要点**
+
+![图文5项](assets/examples/demo/text-image-5.png)
+
+**10 项 · 五行两列**
+
+![图文10项](assets/examples/demo/text-image-10.png)
+
+（6–9 项的布局同属同一视觉体系，见 `templates/` 目录。）
+
+### 图表
 
 **柱状图（原生可编辑）**
 
-![柱状图](assets/examples/06-chart-bar.png)
+![柱状图](assets/examples/demo/chart-bar.png)
+
+**饼图**
+
+![饼图](assets/examples/demo/chart-pie.png)
+
+**折线图**
+
+![折线图](assets/examples/demo/chart-line.png)
+
+### 风格变体
+
+同一内容、不同色板——每套都是完整可编辑的成品：
+
+**商务蓝（默认）**
+
+![商务蓝](assets/examples/demo/cover.png)
+
+**深蓝金**
+
+![深蓝金](assets/examples/demo/cover-deepblue-gold.png)
+
+**活力红蓝**
+
+![活力红蓝](assets/examples/demo/cover-vibrant-redblue.png)
 
 另附完整 6 页示例成品：[`out/examples.pptx`](out/examples.pptx)。
+
+## 🎨 如何选择风格
+
+不懂设计也能定风格——skill 通过**三层机制**帮你做决定：
+
+**第 1 层：告诉 Agent 你的偏好（工作流第 1 步）**
+
+开始制作时，Agent 会问主题、页数、**风格偏好**和品牌素材。从三套预设色板里挑（或直接说"你来定"用安全默认）：
+
+| 色板 | 气质 | 适用场景 |
+|---|---|---|
+| **商务蓝**（默认） | 稳重、可靠、商务感 | 汇报、复盘、通用商务——最稳妥的选择 |
+| **深蓝金** | 高级、沉稳、有质感 | 路演、高管汇报、年度/颁奖类 |
+| **活力红蓝** | 醒目、年轻、有活力 | 市场推广、产品发布、面向年轻受众 |
+
+**第 2 层：先看再定（样张确认）**
+
+这是真正的决策点：Agent 先做 2–3 页样张（封面 + 内容 + 图表）给你看截图，**你在这里确认风格**。感觉不对就要求调整或换色板——样张改动成本极低，你是在 2–3 页上做方向决策，而不是在 20 页成品上改。
+
+**第 3 层：制作中换变体（中途改变主意也来得及）**
+
+批量制作开始后，仍可要求换风格（如"整套换成金色色板"）。Agent 会出 2–3 个变体——内容、页数不变，只换视觉层——你挑一个即可。
+
+**品牌色优先。** 你提供品牌色/logo 时，skill 直接用你的品牌色板，优先级高于预设色板。拿不准就回复"不确定"，Agent 默认用商务蓝出样张，你再从样张里决定。
 
 ## 🚀 快速开始
 
