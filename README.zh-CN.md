@@ -256,6 +256,8 @@ ppt-forge/
 
 本技能由 **北京盖亚启悦信息科技有限公司** 开发并维护。
 
+![公司形象](assets/company-logo.png)
+
 ## 📜 版权与许可
 
 - HTML → PPTX 转换引擎 vendored 自 [**花叔 huashu-design**](https://github.com/alchaincyf/huashu-design)（作者 alchaincyf，**MIT 许可**），署名保留在 `scripts/` 中。

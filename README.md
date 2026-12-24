@@ -258,6 +258,8 @@ ppt-forge/
 
 This skill is developed and maintained by **Beijing GaiaCheery Information & Technology Co., Ltd.**
 
+![Company](assets/company-logo.png)
+
 ## 📜 Credits & license
 
 - The HTML → PPTX conversion engine is vendored from [**huashu-design**](https://github.com/alchaincyf/huashu-design) by alchaincyf (**MIT License**). Copyright notice preserved in `scripts/`.
