@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+// Copyright (c) 2026 alchaincyf (花叔). MIT License.
+// Vendored from https://github.com/alchaincyf/huashu-design — see LICENSE.
 /**
  * export_deck_pptx.mjs — 把多文件 slide deck 导出为可编辑 PPTX
  *
