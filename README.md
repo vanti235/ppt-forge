@@ -129,6 +129,29 @@ After batch production starts, you can still ask for variants (e.g. "give me the
 
 **Brand colors always win.** If you provide brand colors or a logo, the skill uses your brand palette and it takes priority over the presets. If you're unsure, say "不确定" — the agent defaults to Business Blue and shows you samples to decide from.
 
+## 🏢 Using your company template
+
+**Yes — you can use your company's own template.** The skill can't import a `.pptx` master directly (it builds decks from HTML), but it reproduces your company's look in two ways:
+
+**Option A (recommended): extract brand elements and apply them everywhere**
+
+1. Extract brand colors, fonts and logo from your company template in one command:
+
+```bash
+python scripts/extract_brand.py --pptx "公司模板.pptx" --out brand.json --assets-out assets/brand
+```
+
+It reads the theme color palette (12 colors), title/body fonts, and auto-picks a web-friendly logo (PNG/JPG; EMF/WMF files get a warning to convert first).
+
+2. Hand the resulting `brand.json` (or just tell the agent your brand colors) to the skill. All templates render in your brand palette.
+3. The exported `.pptx` is fully your company's style — and every element stays natively editable.
+
+**Option B: apply your master after export**
+
+The exported `.pptx` contains native objects, so in PowerPoint/WPS you can "Reuse Template" / apply your company master — content stays editable. Best when your company enforces strict layout rules (fixed footers, page numbers, logo placement).
+
+The agent will also ask for brand assets during the initial questions — if you have a template file or brand colors, just mention them.
+
 ## 🚀 Quick start
 
 ### 1. Environment
@@ -167,6 +190,7 @@ The agent will:
 | `node scripts/make_placeholder_art.mjs --out assets/examples` | Generate business placeholder images |
 | `node scripts/export_deck_pptx.mjs --slides <dir> --out <deck.pptx>` | **Export HTML slides to native editable .pptx** |
 | `python scripts/analyze_layout_lib.py --lib <dir> --out stats.json --sample 6` | Analyze a layout library for design stats |
+| `python scripts/extract_brand.py --pptx <template.pptx> --out brand.json [--assets-out assets/brand]` | Extract brand colors/fonts/logo from a company .pptx template |
 
 ## 📐 Design system
 

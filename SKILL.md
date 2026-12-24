@@ -84,6 +84,27 @@ node scripts/export_deck_pptx.mjs --slides <页面目录> --out <输出目录>/d
 
 导出后向用户交付：`deck.pptx`（可编辑成品）+ HTML 预览（浏览器快速查看效果）。
 
+## 公司模板 / Company templates
+
+**支持复用公司模板的品牌元素**（主题色、字体、logo），生成的 PPT 直接是公司风格。**不支持**把公司 .pptx 直接当基底导入（HTML→PPTX 路线不读取现有母版），但有两条可用路径：
+
+**路径 A（推荐）：提取品牌元素，全程套用**
+
+1. 用 `extract_brand.py` 从公司 .pptx 中提取品牌元素，输出 `brand.json`：
+
+```bash
+python scripts/extract_brand.py --pptx "公司模板.pptx" --out brand.json --assets-out assets/brand
+```
+
+提取内容：主题色板 12 项（强调色 1-6、背景、文字等）、标题/正文字体、logo 图片（自动选网页友好格式，EMF 等会给出警告）。
+
+2. 把 `brand.json` 的色值/字体/logo 提供给 skill（或用户直接告知色值），HTML 模板全部使用这些品牌元素渲染。
+3. 导出的 .pptx 即为公司品牌风格，**元素全部原生可编辑**。
+
+**路径 B：导出后在 PowerPoint 里套母版**
+
+生成的 .pptx 是原生对象，用户可在 PowerPoint/WPS 中「重用模板」或套用公司母版，内容保持可编辑。适合公司对版式有严格规范（固定页脚、页码、logo 位置）的场景。
+
 ## 硬约束（违反直接报错，不产出 PPTX）
 
 HTML 必须遵守以下 4 条，这是 `scripts/html2pptx.js`（vendored，源自花叔 MIT 项目）的强制校验：
@@ -128,6 +149,7 @@ HTML 必须遵守以下 4 条，这是 `scripts/html2pptx.js`（vendored，源�
 | `node scripts/make_placeholder_art.mjs --out assets/examples` | 生成商务占位图 |
 | `node scripts/export_deck_pptx.mjs --slides <目录> --out <文件.pptx>` | **HTML 目录 → 原生可编辑 .pptx** |
 | `python scripts/analyze_layout_lib.py --lib <版式库目录> --out stats.json --sample 6` | 版式库统计（可复现设计依据） |
+| `python scripts/extract_brand.py --pptx <公司模板.pptx> --out brand.json [--assets-out assets/brand]` | 从公司 .pptx 提取品牌色/字体/logo，供套用公司风格 |
 
 ## 目录结构
 

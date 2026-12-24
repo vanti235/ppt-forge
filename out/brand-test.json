@@ -1,0 +1,1724 @@
+{
+  "source": "F:\\PPT Resources\\版式库\\01-封面页(185).pptx",
+  "palette": {
+    "深色1（正文文字）": "#000000",
+    "浅色1（背景）": "#FFFFFF",
+    "深色2": "#44546A",
+    "浅色2": "#E7E6E6",
+    "强调色1": "#4472C4",
+    "强调色2": "#ED7D31",
+    "强调色3": "#A5A5A5",
+    "强调色4": "#FFC000",
+    "强调色5": "#5B9BD5",
+    "强调色6": "#70AD47",
+    "超链接": "#0563C1",
+    "已访问链接": "#954F72"
+  },
+  "fonts": {
+    "majorFont": {
+      "latin": "等线 Light",
+      "ea": ""
+    },
+    "minorFont": {
+      "latin": "等线",
+      "ea": ""
+    }
+  },
+  "images": [
+    {
+      "name": "image7.emf",
+      "size": 188,
+      "ext": "emf"
+    },
+    {
+      "name": "image12.emf",
+      "size": 188,
+      "ext": "emf"
+    },
+    {
+      "name": "image15.emf",
+      "size": 188,
+      "ext": "emf"
+    },
+    {
+      "name": "image206.png",
+      "size": 262,
+      "ext": "png"
+    },
+    {
+      "name": "image6.png",
+      "size": 952,
+      "ext": "png"
+    },
+    {
+      "name": "image207.jpg",
+      "size": 1333,
+      "ext": "jpg"
+    },
+    {
+      "name": "image5.png",
+      "size": 1407,
+      "ext": "png"
+    },
+    {
+      "name": "image208.png",
+      "size": 1611,
+      "ext": "png"
+    },
+    {
+      "name": "image3.png",
+      "size": 1679,
+      "ext": "png"
+    },
+    {
+      "name": "image4.png",
+      "size": 2224,
+      "ext": "png"
+    },
+    {
+      "name": "image123.png",
+      "size": 2267,
+      "ext": "png"
+    },
+    {
+      "name": "image313.png",
+      "size": 4540,
+      "ext": "png"
+    },
+    {
+      "name": "image302.png",
+      "size": 5014,
+      "ext": "png"
+    },
+    {
+      "name": "hdphoto9.wdp",
+      "size": 5089,
+      "ext": "wdp"
+    },
+    {
+      "name": "image217.png",
+      "size": 5336,
+      "ext": "png"
+    },
+    {
+      "name": "image146.png",
+      "size": 5407,
+      "ext": "png"
+    },
+    {
+      "name": "image95.svg",
+      "size": 5617,
+      "ext": "svg"
+    },
+    {
+      "name": "image131.png",
+      "size": 6733,
+      "ext": "png"
+    },
+    {
+      "name": "image38.png",
+      "size": 6745,
+      "ext": "png"
+    },
+    {
+      "name": "image215.png",
+      "size": 7751,
+      "ext": "png"
+    },
+    {
+      "name": "image178.jpg",
+      "size": 8861,
+      "ext": "jpg"
+    },
+    {
+      "name": "image310.png",
+      "size": 8891,
+      "ext": "png"
+    },
+    {
+      "name": "image174.png",
+      "size": 11013,
+      "ext": "png"
+    },
+    {
+      "name": "image163.png",
+      "size": 11186,
+      "ext": "png"
+    },
+    {
+      "name": "image274.svg",
+      "size": 13337,
+      "ext": "svg"
+    },
+    {
+      "name": "image173.png",
+      "size": 13350,
+      "ext": "png"
+    },
+    {
+      "name": "image10.png",
+      "size": 14094,
+      "ext": "png"
+    },
+    {
+      "name": "image13.png",
+      "size": 14740,
+      "ext": "png"
+    },
+    {
+      "name": "image17.png",
+      "size": 15127,
+      "ext": "png"
+    },
+    {
+      "name": "image73.png",
+      "size": 15536,
+      "ext": "png"
+    },
+    {
+      "name": "hdphoto3.wdp",
+      "size": 17696,
+      "ext": "wdp"
+    },
+    {
+      "name": "image8.png",
+      "size": 19028,
+      "ext": "png"
+    },
+    {
+      "name": "image305.png",
+      "size": 19202,
+      "ext": "png"
+    },
+    {
+      "name": "image209.png",
+      "size": 19334,
+      "ext": "png"
+    },
+    {
+      "name": "image204.jpg",
+      "size": 19700,
+      "ext": "jpg"
+    },
+    {
+      "name": "image277.png",
+      "size": 21612,
+      "ext": "png"
+    },
+    {
+      "name": "image172.png",
+      "size": 24765,
+      "ext": "png"
+    },
+    {
+      "name": "image19.png",
+      "size": 25092,
+      "ext": "png"
+    },
+    {
+      "name": "image14.png",
+      "size": 25118,
+      "ext": "png"
+    },
+    {
+      "name": "image212.png",
+      "size": 26261,
+      "ext": "png"
+    },
+    {
+      "name": "image21.png",
+      "size": 26758,
+      "ext": "png"
+    },
+    {
+      "name": "image18.png",
+      "size": 26961,
+      "ext": "png"
+    },
+    {
+      "name": "image230.png",
+      "size": 27560,
+      "ext": "png"
+    },
+    {
+      "name": "image134.jpg",
+      "size": 27975,
+      "ext": "jpg"
+    },
+    {
+      "name": "image20.png",
+      "size": 27990,
+      "ext": "png"
+    },
+    {
+      "name": "image48.tiff",
+      "size": 29646,
+      "ext": "tiff"
+    },
+    {
+      "name": "hdphoto1.wdp",
+      "size": 31931,
+      "ext": "wdp"
+    },
+    {
+      "name": "image74.png",
+      "size": 32808,
+      "ext": "png"
+    },
+    {
+      "name": "image104.jpg",
+      "size": 33276,
+      "ext": "jpg"
+    },
+    {
+      "name": "image224.png",
+      "size": 33702,
+      "ext": "png"
+    },
+    {
+      "name": "hdphoto13.wdp",
+      "size": 34897,
+      "ext": "wdp"
+    },
+    {
+      "name": "image11.png",
+      "size": 35120,
+      "ext": "png"
+    },
+    {
+      "name": "image301.png",
+      "size": 35289,
+      "ext": "png"
+    },
+    {
+      "name": "image132.png",
+      "size": 37452,
+      "ext": "png"
+    },
+    {
+      "name": "image97.jpg",
+      "size": 39356,
+      "ext": "jpg"
+    },
+    {
+      "name": "image210.png",
+      "size": 41720,
+      "ext": "png"
+    },
+    {
+      "name": "image2.png",
+      "size": 43039,
+      "ext": "png"
+    },
+    {
+      "name": "hdphoto8.wdp",
+      "size": 44920,
+      "ext": "wdp"
+    },
+    {
+      "name": "image273.png",
+      "size": 46960,
+      "ext": "png"
+    },
+    {
+      "name": "image194.jpg",
+      "size": 48127,
+      "ext": "jpg"
+    },
+    {
+      "name": "hdphoto18.wdp",
+      "size": 49152,
+      "ext": "wdp"
+    },
+    {
+      "name": "image105.jpg",
+      "size": 49301,
+      "ext": "jpg"
+    },
+    {
+      "name": "image162.png",
+      "size": 50790,
+      "ext": "png"
+    },
+    {
+      "name": "image119.jpg",
+      "size": 54755,
+      "ext": "jpg"
+    },
+    {
+      "name": "image94.png",
+      "size": 56597,
+      "ext": "png"
+    },
+    {
+      "name": "image68.png",
+      "size": 56605,
+      "ext": "png"
+    },
+    {
+      "name": "image136.jpg",
+      "size": 57165,
+      "ext": "jpg"
+    },
+    {
+      "name": "image91.png",
+      "size": 57577,
+      "ext": "png"
+    },
+    {
+      "name": "image282.png",
+      "size": 57756,
+      "ext": "png"
+    },
+    {
+      "name": "image138.jpg",
+      "size": 57966,
+      "ext": "jpg"
+    },
+    {
+      "name": "image235.png",
+      "size": 58610,
+      "ext": "png"
+    },
+    {
+      "name": "image248.jpg",
+      "size": 59678,
+      "ext": "jpg"
+    },
+    {
+      "name": "image52.png",
+      "size": 61195,
+      "ext": "png"
+    },
+    {
+      "name": "image249.jpg",
+      "size": 61593,
+      "ext": "jpg"
+    },
+    {
+      "name": "image231.png",
+      "size": 61821,
+      "ext": "png"
+    },
+    {
+      "name": "image288.jpg",
+      "size": 64214,
+      "ext": "jpg"
+    },
+    {
+      "name": "hdphoto21.wdp",
+      "size": 65871,
+      "ext": "wdp"
+    },
+    {
+      "name": "image211.png",
+      "size": 66198,
+      "ext": "png"
+    },
+    {
+      "name": "hdphoto16.wdp",
+      "size": 66549,
+      "ext": "wdp"
+    },
+    {
+      "name": "image109.jpg",
+      "size": 67636,
+      "ext": "jpg"
+    },
+    {
+      "name": "image53.png",
+      "size": 68369,
+      "ext": "png"
+    },
+    {
+      "name": "hdphoto23.wdp",
+      "size": 68647,
+      "ext": "wdp"
+    },
+    {
+      "name": "image232.png",
+      "size": 69937,
+      "ext": "png"
+    },
+    {
+      "name": "image291.jpg",
+      "size": 70742,
+      "ext": "jpg"
+    },
+    {
+      "name": "image193.jpg",
+      "size": 71568,
+      "ext": "jpg"
+    },
+    {
+      "name": "image262.jpg",
+      "size": 72430,
+      "ext": "jpg"
+    },
+    {
+      "name": "image139.png",
+      "size": 72750,
+      "ext": "png"
+    },
+    {
+      "name": "image170.png",
+      "size": 72958,
+      "ext": "png"
+    },
+    {
+      "name": "image90.png",
+      "size": 77724,
+      "ext": "png"
+    },
+    {
+      "name": "image238.jpg",
+      "size": 79659,
+      "ext": "jpg"
+    },
+    {
+      "name": "hdphoto2.wdp",
+      "size": 81378,
+      "ext": "wdp"
+    },
+    {
+      "name": "image233.png",
+      "size": 82185,
+      "ext": "png"
+    },
+    {
+      "name": "image71.jpg",
+      "size": 82363,
+      "ext": "jpg"
+    },
+    {
+      "name": "image92.jpg",
+      "size": 84136,
+      "ext": "jpg"
+    },
+    {
+      "name": "image9.jpg",
+      "size": 88466,
+      "ext": "jpg"
+    },
+    {
+      "name": "image70.png",
+      "size": 89402,
+      "ext": "png"
+    },
+    {
+      "name": "image34.jpg",
+      "size": 91320,
+      "ext": "jpg"
+    },
+    {
+      "name": "image266.jpg",
+      "size": 95769,
+      "ext": "jpg"
+    },
+    {
+      "name": "image117.png",
+      "size": 96884,
+      "ext": "png"
+    },
+    {
+      "name": "image55.jpg",
+      "size": 98906,
+      "ext": "jpg"
+    },
+    {
+      "name": "image54.png",
+      "size": 100643,
+      "ext": "png"
+    },
+    {
+      "name": "image244.jpg",
+      "size": 101074,
+      "ext": "jpg"
+    },
+    {
+      "name": "hdphoto7.wdp",
+      "size": 104925,
+      "ext": "wdp"
+    },
+    {
+      "name": "image98.jpg",
+      "size": 105212,
+      "ext": "jpg"
+    },
+    {
+      "name": "hdphoto24.wdp",
+      "size": 108991,
+      "ext": "wdp"
+    },
+    {
+      "name": "hdphoto15.wdp",
+      "size": 109175,
+      "ext": "wdp"
+    },
+    {
+      "name": "image30.jpeg",
+      "size": 110471,
+      "ext": "jpeg"
+    },
+    {
+      "name": "image192.jpg",
+      "size": 114870,
+      "ext": "jpg"
+    },
+    {
+      "name": "image225.png",
+      "size": 115681,
+      "ext": "png"
+    },
+    {
+      "name": "hdphoto12.wdp",
+      "size": 115957,
+      "ext": "wdp"
+    },
+    {
+      "name": "image158.png",
+      "size": 116096,
+      "ext": "png"
+    },
+    {
+      "name": "image280.png",
+      "size": 117712,
+      "ext": "png"
+    },
+    {
+      "name": "image96.jpg",
+      "size": 122703,
+      "ext": "jpg"
+    },
+    {
+      "name": "image239.png",
+      "size": 123771,
+      "ext": "png"
+    },
+    {
+      "name": "image263.jpeg",
+      "size": 127096,
+      "ext": "jpeg"
+    },
+    {
+      "name": "image26.jpeg",
+      "size": 128748,
+      "ext": "jpeg"
+    },
+    {
+      "name": "image25.jpeg",
+      "size": 129917,
+      "ext": "jpeg"
+    },
+    {
+      "name": "image154.jpeg",
+      "size": 131001,
+      "ext": "jpeg"
+    },
+    {
+      "name": "image27.jpeg",
+      "size": 136836,
+      "ext": "jpeg"
+    },
+    {
+      "name": "image39.jpg",
+      "size": 142001,
+      "ext": "jpg"
+    },
+    {
+      "name": "image28.jpeg",
+      "size": 142422,
+      "ext": "jpeg"
+    },
+    {
+      "name": "image200.png",
+      "size": 142649,
+      "ext": "png"
+    },
+    {
+      "name": "hdphoto17.wdp",
+      "size": 146541,
+      "ext": "wdp"
+    },
+    {
+      "name": "image103.jpg",
+      "size": 146887,
+      "ext": "jpg"
+    },
+    {
+      "name": "image213.jpg",
+      "size": 149032,
+      "ext": "jpg"
+    },
+    {
+      "name": "image159.jpg",
+      "size": 150328,
+      "ext": "jpg"
+    },
+    {
+      "name": "image24.jpeg",
+      "size": 150378,
+      "ext": "jpeg"
+    },
+    {
+      "name": "image190.png",
+      "size": 151314,
+      "ext": "png"
+    },
+    {
+      "name": "image41.jpg",
+      "size": 155114,
+      "ext": "jpg"
+    },
+    {
+      "name": "image183.png",
+      "size": 164455,
+      "ext": "png"
+    },
+    {
+      "name": "image259.jpeg",
+      "size": 164586,
+      "ext": "jpeg"
+    },
+    {
+      "name": "image240.jpg",
+      "size": 164850,
+      "ext": "jpg"
+    },
+    {
+      "name": "image29.jpeg",
+      "size": 170892,
+      "ext": "jpeg"
+    },
+    {
+      "name": "hdphoto5.wdp",
+      "size": 172850,
+      "ext": "wdp"
+    },
+    {
+      "name": "image268.jpg",
+      "size": 173989,
+      "ext": "jpg"
+    },
+    {
+      "name": "image99.jpg",
+      "size": 175947,
+      "ext": "jpg"
+    },
+    {
+      "name": "image85.png",
+      "size": 176124,
+      "ext": "png"
+    },
+    {
+      "name": "hdphoto14.wdp",
+      "size": 177025,
+      "ext": "wdp"
+    },
+    {
+      "name": "image171.png",
+      "size": 177583,
+      "ext": "png"
+    },
+    {
+      "name": "image114.jpg",
+      "size": 178720,
+      "ext": "jpg"
+    },
+    {
+      "name": "image257.jpg",
+      "size": 179952,
+      "ext": "jpg"
+    },
+    {
+      "name": "image143.png",
+      "size": 181745,
+      "ext": "png"
+    },
+    {
+      "name": "image189.png",
+      "size": 183729,
+      "ext": "png"
+    },
+    {
+      "name": "image278.png",
+      "size": 187656,
+      "ext": "png"
+    },
+    {
+      "name": "image293.png",
+      "size": 187707,
+      "ext": "png"
+    },
+    {
+      "name": "image287.jpg",
+      "size": 189504,
+      "ext": "jpg"
+    },
+    {
+      "name": "image57.jpg",
+      "size": 193594,
+      "ext": "jpg"
+    },
+    {
+      "name": "image290.jpg",
+      "size": 193891,
+      "ext": "jpg"
+    },
+    {
+      "name": "image180.jpg",
+      "size": 195666,
+      "ext": "jpg"
+    },
+    {
+      "name": "image179.jpg",
+      "size": 199061,
+      "ext": "jpg"
+    },
+    {
+      "name": "image102.jpg",
+      "size": 204381,
+      "ext": "jpg"
+    },
+    {
+      "name": "image256.jpg",
+      "size": 214106,
+      "ext": "jpg"
+    },
+    {
+      "name": "image145.png",
+      "size": 216977,
+      "ext": "png"
+    },
+    {
+      "name": "image129.jpg",
+      "size": 218449,
+      "ext": "jpg"
+    },
+    {
+      "name": "image118.jpg",
+      "size": 220458,
+      "ext": "jpg"
+    },
+    {
+      "name": "image144.png",
+      "size": 220804,
+      "ext": "png"
+    },
+    {
+      "name": "image147.jpg",
+      "size": 222322,
+      "ext": "jpg"
+    },
+    {
+      "name": "image128.jpg",
+      "size": 226978,
+      "ext": "jpg"
+    },
+    {
+      "name": "image101.jpg",
+      "size": 228951,
+      "ext": "jpg"
+    },
+    {
+      "name": "image252.jpeg",
+      "size": 233775,
+      "ext": "jpeg"
+    },
+    {
+      "name": "image32.jpg",
+      "size": 234299,
+      "ext": "jpg"
+    },
+    {
+      "name": "image295.png",
+      "size": 236633,
+      "ext": "png"
+    },
+    {
+      "name": "image167.png",
+      "size": 237706,
+      "ext": "png"
+    },
+    {
+      "name": "hdphoto22.wdp",
+      "size": 238851,
+      "ext": "wdp"
+    },
+    {
+      "name": "image49.png",
+      "size": 241156,
+      "ext": "png"
+    },
+    {
+      "name": "image149.jpg",
+      "size": 245671,
+      "ext": "jpg"
+    },
+    {
+      "name": "image271.jpg",
+      "size": 246230,
+      "ext": "jpg"
+    },
+    {
+      "name": "image294.png",
+      "size": 249667,
+      "ext": "png"
+    },
+    {
+      "name": "image181.png",
+      "size": 250763,
+      "ext": "png"
+    },
+    {
+      "name": "image242.jpg",
+      "size": 253541,
+      "ext": "jpg"
+    },
+    {
+      "name": "image84.png",
+      "size": 255169,
+      "ext": "png"
+    },
+    {
+      "name": "image306.jpeg",
+      "size": 264187,
+      "ext": "jpeg"
+    },
+    {
+      "name": "image260.jpg",
+      "size": 280226,
+      "ext": "jpg"
+    },
+    {
+      "name": "image127.png",
+      "size": 280320,
+      "ext": "png"
+    },
+    {
+      "name": "image148.jpg",
+      "size": 286872,
+      "ext": "jpg"
+    },
+    {
+      "name": "image205.png",
+      "size": 287961,
+      "ext": "png"
+    },
+    {
+      "name": "image69.png",
+      "size": 299733,
+      "ext": "png"
+    },
+    {
+      "name": "image289.jpg",
+      "size": 304937,
+      "ext": "jpg"
+    },
+    {
+      "name": "image107.jpg",
+      "size": 309490,
+      "ext": "jpg"
+    },
+    {
+      "name": "image284.jpg",
+      "size": 311040,
+      "ext": "jpg"
+    },
+    {
+      "name": "image253.png",
+      "size": 312475,
+      "ext": "png"
+    },
+    {
+      "name": "hdphoto4.wdp",
+      "size": 312555,
+      "ext": "wdp"
+    },
+    {
+      "name": "image270.jpg",
+      "size": 312803,
+      "ext": "jpg"
+    },
+    {
+      "name": "image308.png",
+      "size": 319420,
+      "ext": "png"
+    },
+    {
+      "name": "image269.jpg",
+      "size": 321231,
+      "ext": "jpg"
+    },
+    {
+      "name": "image1.jpeg",
+      "size": 322489,
+      "ext": "jpeg"
+    },
+    {
+      "name": "image100.jpg",
+      "size": 325521,
+      "ext": "jpg"
+    },
+    {
+      "name": "image166.png",
+      "size": 326275,
+      "ext": "png"
+    },
+    {
+      "name": "image276.jpg",
+      "size": 333000,
+      "ext": "jpg"
+    },
+    {
+      "name": "image78.png",
+      "size": 337622,
+      "ext": "png"
+    },
+    {
+      "name": "image31.jpg",
+      "size": 341497,
+      "ext": "jpg"
+    },
+    {
+      "name": "image64.png",
+      "size": 341754,
+      "ext": "png"
+    },
+    {
+      "name": "image258.jpg",
+      "size": 345556,
+      "ext": "jpg"
+    },
+    {
+      "name": "image246.jpg",
+      "size": 350769,
+      "ext": "jpg"
+    },
+    {
+      "name": "image89.jpeg",
+      "size": 355157,
+      "ext": "jpeg"
+    },
+    {
+      "name": "image250.png",
+      "size": 357374,
+      "ext": "png"
+    },
+    {
+      "name": "image40.jpg",
+      "size": 357726,
+      "ext": "jpg"
+    },
+    {
+      "name": "image60.png",
+      "size": 359375,
+      "ext": "png"
+    },
+    {
+      "name": "image241.png",
+      "size": 359712,
+      "ext": "png"
+    },
+    {
+      "name": "image296.png",
+      "size": 373616,
+      "ext": "png"
+    },
+    {
+      "name": "image42.jpg",
+      "size": 377023,
+      "ext": "jpg"
+    },
+    {
+      "name": "image23.png",
+      "size": 377555,
+      "ext": "png"
+    },
+    {
+      "name": "image82.png",
+      "size": 382854,
+      "ext": "png"
+    },
+    {
+      "name": "image133.jpeg",
+      "size": 388820,
+      "ext": "jpeg"
+    },
+    {
+      "name": "image59.png",
+      "size": 394725,
+      "ext": "png"
+    },
+    {
+      "name": "image116.jpg",
+      "size": 397468,
+      "ext": "jpg"
+    },
+    {
+      "name": "image219.png",
+      "size": 399637,
+      "ext": "png"
+    },
+    {
+      "name": "image243.jpg",
+      "size": 401318,
+      "ext": "jpg"
+    },
+    {
+      "name": "image124.png",
+      "size": 402335,
+      "ext": "png"
+    },
+    {
+      "name": "image223.png",
+      "size": 406538,
+      "ext": "png"
+    },
+    {
+      "name": "image77.jpg",
+      "size": 421434,
+      "ext": "jpg"
+    },
+    {
+      "name": "image120.jpg",
+      "size": 421765,
+      "ext": "jpg"
+    },
+    {
+      "name": "image264.jpg",
+      "size": 429002,
+      "ext": "jpg"
+    },
+    {
+      "name": "image176.jpg",
+      "size": 437383,
+      "ext": "jpg"
+    },
+    {
+      "name": "image46.jpg",
+      "size": 440991,
+      "ext": "jpg"
+    },
+    {
+      "name": "image298.png",
+      "size": 446599,
+      "ext": "png"
+    },
+    {
+      "name": "image228.png",
+      "size": 449001,
+      "ext": "png"
+    },
+    {
+      "name": "image227.jpg",
+      "size": 467201,
+      "ext": "jpg"
+    },
+    {
+      "name": "image113.jpg",
+      "size": 470707,
+      "ext": "jpg"
+    },
+    {
+      "name": "image63.png",
+      "size": 473172,
+      "ext": "png"
+    },
+    {
+      "name": "image152.png",
+      "size": 481032,
+      "ext": "png"
+    },
+    {
+      "name": "hdphoto11.wdp",
+      "size": 492702,
+      "ext": "wdp"
+    },
+    {
+      "name": "image141.jpg",
+      "size": 493542,
+      "ext": "jpg"
+    },
+    {
+      "name": "image51.png",
+      "size": 496410,
+      "ext": "png"
+    },
+    {
+      "name": "image281.jpg",
+      "size": 503568,
+      "ext": "jpg"
+    },
+    {
+      "name": "image50.png",
+      "size": 509078,
+      "ext": "png"
+    },
+    {
+      "name": "image314.jpeg",
+      "size": 515217,
+      "ext": "jpeg"
+    },
+    {
+      "name": "image195.png",
+      "size": 517735,
+      "ext": "png"
+    },
+    {
+      "name": "image106.jpg",
+      "size": 523502,
+      "ext": "jpg"
+    },
+    {
+      "name": "image137.png",
+      "size": 549124,
+      "ext": "png"
+    },
+    {
+      "name": "image279.png",
+      "size": 549548,
+      "ext": "png"
+    },
+    {
+      "name": "image88.png",
+      "size": 558871,
+      "ext": "png"
+    },
+    {
+      "name": "image157.png",
+      "size": 564372,
+      "ext": "png"
+    },
+    {
+      "name": "image285.jpg",
+      "size": 571874,
+      "ext": "jpg"
+    },
+    {
+      "name": "image142.png",
+      "size": 577862,
+      "ext": "png"
+    },
+    {
+      "name": "image110.jpg",
+      "size": 593792,
+      "ext": "jpg"
+    },
+    {
+      "name": "image222.png",
+      "size": 594904,
+      "ext": "png"
+    },
+    {
+      "name": "image72.png",
+      "size": 620041,
+      "ext": "png"
+    },
+    {
+      "name": "image115.jpg",
+      "size": 655516,
+      "ext": "jpg"
+    },
+    {
+      "name": "image35.png",
+      "size": 664163,
+      "ext": "png"
+    },
+    {
+      "name": "image188.png",
+      "size": 679227,
+      "ext": "png"
+    },
+    {
+      "name": "image203.jpg",
+      "size": 687876,
+      "ext": "jpg"
+    },
+    {
+      "name": "image150.png",
+      "size": 713956,
+      "ext": "png"
+    },
+    {
+      "name": "image47.jpg",
+      "size": 730935,
+      "ext": "jpg"
+    },
+    {
+      "name": "hdphoto6.wdp",
+      "size": 735906,
+      "ext": "wdp"
+    },
+    {
+      "name": "image140.png",
+      "size": 740201,
+      "ext": "png"
+    },
+    {
+      "name": "image265.jpg",
+      "size": 747057,
+      "ext": "jpg"
+    },
+    {
+      "name": "image16.jpeg",
+      "size": 756737,
+      "ext": "jpeg"
+    },
+    {
+      "name": "image165.png",
+      "size": 762614,
+      "ext": "png"
+    },
+    {
+      "name": "image93.png",
+      "size": 786024,
+      "ext": "png"
+    },
+    {
+      "name": "image245.png",
+      "size": 798654,
+      "ext": "png"
+    },
+    {
+      "name": "image186.png",
+      "size": 814884,
+      "ext": "png"
+    },
+    {
+      "name": "image177.png",
+      "size": 835507,
+      "ext": "png"
+    },
+    {
+      "name": "image267.jpg",
+      "size": 839149,
+      "ext": "jpg"
+    },
+    {
+      "name": "image185.png",
+      "size": 839330,
+      "ext": "png"
+    },
+    {
+      "name": "image202.jpg",
+      "size": 856112,
+      "ext": "jpg"
+    },
+    {
+      "name": "image226.png",
+      "size": 857353,
+      "ext": "png"
+    },
+    {
+      "name": "image251.png",
+      "size": 864480,
+      "ext": "png"
+    },
+    {
+      "name": "image234.jpg",
+      "size": 865992,
+      "ext": "jpg"
+    },
+    {
+      "name": "image237.jpeg",
+      "size": 870658,
+      "ext": "jpeg"
+    },
+    {
+      "name": "image108.jpg",
+      "size": 885070,
+      "ext": "jpg"
+    },
+    {
+      "name": "image275.jpg",
+      "size": 888330,
+      "ext": "jpg"
+    },
+    {
+      "name": "image198.jpg",
+      "size": 891694,
+      "ext": "jpg"
+    },
+    {
+      "name": "image153.jpg",
+      "size": 936824,
+      "ext": "jpg"
+    },
+    {
+      "name": "image303.png",
+      "size": 958413,
+      "ext": "png"
+    },
+    {
+      "name": "image229.png",
+      "size": 961663,
+      "ext": "png"
+    },
+    {
+      "name": "image112.jpg",
+      "size": 965502,
+      "ext": "jpg"
+    },
+    {
+      "name": "image164.png",
+      "size": 976090,
+      "ext": "png"
+    },
+    {
+      "name": "image254.jpg",
+      "size": 1031124,
+      "ext": "jpg"
+    },
+    {
+      "name": "image155.png",
+      "size": 1057060,
+      "ext": "png"
+    },
+    {
+      "name": "image196.png",
+      "size": 1057790,
+      "ext": "png"
+    },
+    {
+      "name": "image187.png",
+      "size": 1066086,
+      "ext": "png"
+    },
+    {
+      "name": "image236.jpg",
+      "size": 1096858,
+      "ext": "jpg"
+    },
+    {
+      "name": "image151.jpg",
+      "size": 1102721,
+      "ext": "jpg"
+    },
+    {
+      "name": "image135.jpeg",
+      "size": 1104781,
+      "ext": "jpeg"
+    },
+    {
+      "name": "image80.jpeg",
+      "size": 1108363,
+      "ext": "jpeg"
+    },
+    {
+      "name": "image309.jpg",
+      "size": 1119274,
+      "ext": "jpg"
+    },
+    {
+      "name": "hdphoto19.wdp",
+      "size": 1127852,
+      "ext": "wdp"
+    },
+    {
+      "name": "image304.png",
+      "size": 1133225,
+      "ext": "png"
+    },
+    {
+      "name": "image83.jpg",
+      "size": 1138651,
+      "ext": "jpg"
+    },
+    {
+      "name": "image62.jpeg",
+      "size": 1143381,
+      "ext": "jpeg"
+    },
+    {
+      "name": "image191.png",
+      "size": 1151430,
+      "ext": "png"
+    },
+    {
+      "name": "image33.jpg",
+      "size": 1190226,
+      "ext": "jpg"
+    },
+    {
+      "name": "image261.jpg",
+      "size": 1211893,
+      "ext": "jpg"
+    },
+    {
+      "name": "image58.jpeg",
+      "size": 1215645,
+      "ext": "jpeg"
+    },
+    {
+      "name": "image56.png",
+      "size": 1226666,
+      "ext": "png"
+    },
+    {
+      "name": "image66.jpeg",
+      "size": 1249089,
+      "ext": "jpeg"
+    },
+    {
+      "name": "image160.jpg",
+      "size": 1266390,
+      "ext": "jpg"
+    },
+    {
+      "name": "image161.png",
+      "size": 1409621,
+      "ext": "png"
+    },
+    {
+      "name": "image67.jpeg",
+      "size": 1410920,
+      "ext": "jpeg"
+    },
+    {
+      "name": "hdphoto20.wdp",
+      "size": 1425634,
+      "ext": "wdp"
+    },
+    {
+      "name": "image283.png",
+      "size": 1478746,
+      "ext": "png"
+    },
+    {
+      "name": "image156.png",
+      "size": 1490327,
+      "ext": "png"
+    },
+    {
+      "name": "image216.jpeg",
+      "size": 1534433,
+      "ext": "jpeg"
+    },
+    {
+      "name": "image184.png",
+      "size": 1553191,
+      "ext": "png"
+    },
+    {
+      "name": "image126.jpeg",
+      "size": 1558486,
+      "ext": "jpeg"
+    },
+    {
+      "name": "image61.jpg",
+      "size": 1639573,
+      "ext": "jpg"
+    },
+    {
+      "name": "image255.jpg",
+      "size": 1641165,
+      "ext": "jpg"
+    },
+    {
+      "name": "image36.jpeg",
+      "size": 1715672,
+      "ext": "jpeg"
+    },
+    {
+      "name": "image297.png",
+      "size": 1735310,
+      "ext": "png"
+    },
+    {
+      "name": "image86.png",
+      "size": 1739702,
+      "ext": "png"
+    },
+    {
+      "name": "image214.png",
+      "size": 1887874,
+      "ext": "png"
+    },
+    {
+      "name": "image307.png",
+      "size": 2044952,
+      "ext": "png"
+    },
+    {
+      "name": "image122.png",
+      "size": 2210345,
+      "ext": "png"
+    },
+    {
+      "name": "image272.png",
+      "size": 2216482,
+      "ext": "png"
+    },
+    {
+      "name": "image182.png",
+      "size": 2277188,
+      "ext": "png"
+    },
+    {
+      "name": "image169.png",
+      "size": 2307165,
+      "ext": "png"
+    },
+    {
+      "name": "image121.jpeg",
+      "size": 2308735,
+      "ext": "jpeg"
+    },
+    {
+      "name": "image175.png",
+      "size": 2336421,
+      "ext": "png"
+    },
+    {
+      "name": "image247.png",
+      "size": 2355596,
+      "ext": "png"
+    },
+    {
+      "name": "image199.jpg",
+      "size": 2408493,
+      "ext": "jpg"
+    },
+    {
+      "name": "image218.jpg",
+      "size": 2871651,
+      "ext": "jpg"
+    },
+    {
+      "name": "image292.png",
+      "size": 3337465,
+      "ext": "png"
+    },
+    {
+      "name": "image201.jpeg",
+      "size": 3356460,
+      "ext": "jpeg"
+    },
+    {
+      "name": "image65.png",
+      "size": 3592363,
+      "ext": "png"
+    },
+    {
+      "name": "image168.png",
+      "size": 3602064,
+      "ext": "png"
+    },
+    {
+      "name": "image111.jpg",
+      "size": 3700166,
+      "ext": "jpg"
+    },
+    {
+      "name": "image22.png",
+      "size": 3758400,
+      "ext": "png"
+    },
+    {
+      "name": "hdphoto10.wdp",
+      "size": 4008169,
+      "ext": "wdp"
+    },
+    {
+      "name": "image125.png",
+      "size": 4037123,
+      "ext": "png"
+    },
+    {
+      "name": "image37.png",
+      "size": 4051970,
+      "ext": "png"
+    },
+    {
+      "name": "image79.jpg",
+      "size": 4298166,
+      "ext": "jpg"
+    },
+    {
+      "name": "image197.png",
+      "size": 4417863,
+      "ext": "png"
+    },
+    {
+      "name": "image299.png",
+      "size": 4427873,
+      "ext": "png"
+    },
+    {
+      "name": "image220.png",
+      "size": 4603575,
+      "ext": "png"
+    },
+    {
+      "name": "image221.png",
+      "size": 4655830,
+      "ext": "png"
+    },
+    {
+      "name": "image43.png",
+      "size": 4689754,
+      "ext": "png"
+    },
+    {
+      "name": "image44.png",
+      "size": 4715095,
+      "ext": "png"
+    },
+    {
+      "name": "image286.png",
+      "size": 4724726,
+      "ext": "png"
+    },
+    {
+      "name": "image45.png",
+      "size": 4783986,
+      "ext": "png"
+    },
+    {
+      "name": "image87.png",
+      "size": 4950924,
+      "ext": "png"
+    },
+    {
+      "name": "image312.png",
+      "size": 5637793,
+      "ext": "png"
+    },
+    {
+      "name": "image311.png",
+      "size": 5637880,
+      "ext": "png"
+    },
+    {
+      "name": "image75.png",
+      "size": 6399425,
+      "ext": "png"
+    },
+    {
+      "name": "image300.jpg",
+      "size": 7015301,
+      "ext": "jpg"
+    },
+    {
+      "name": "image81.png",
+      "size": 7873001,
+      "ext": "png"
+    },
+    {
+      "name": "image76.jpg",
+      "size": 16851395,
+      "ext": "jpg"
+    },
+    {
+      "name": "image130.png",
+      "size": 22089379,
+      "ext": "png"
+    }
+  ],
+  "logo": {
+    "name": "image206.png",
+    "path_in_zip": "ppt/media/image206.png"
+  },
+  "warnings": []
+}

@@ -127,6 +127,29 @@
 
 **品牌色优先。** 你提供品牌色/logo 时，skill 直接用你的品牌色板，优先级高于预设色板。拿不准就回复"不确定"，Agent 默认用商务蓝出样张，你再从样张里决定。
 
+## 🏢 使用公司模板
+
+**能用。** skill 不能直接把公司 .pptx 当基底导入（它从 HTML 构建 PPT），但可以原样复现公司模板的视觉效果，有两条路径：
+
+**路径 A（推荐）：提取品牌元素，全程套用**
+
+1. 一条命令从公司模板提取品牌色、字体、logo：
+
+```bash
+python scripts/extract_brand.py --pptx "公司模板.pptx" --out brand.json --assets-out assets/brand
+```
+
+提取内容：主题色板 12 项、标题/正文字体、logo（自动选 PNG/JPG 等网页友好格式，EMF/WMF 会提示先转换）。
+
+2. 把生成的 `brand.json`（或直接告诉 Agent 品牌色值）交给 skill，所有模板按品牌元素渲染。
+3. 导出的 .pptx 即为公司品牌风格，**元素全部原生可编辑**。
+
+**路径 B：导出后在 PowerPoint 里套母版**
+
+导出的 .pptx 是原生对象，可在 PowerPoint/WPS 中「重用模板」或套用公司母版，内容保持可编辑。适合公司对版式有严格规范（固定页脚、页码、logo 位置）的场景。
+
+此外，工作流第 1 步会主动询问品牌素材——你有公司模板或品牌色，直接说明即可。
+
 ## 🚀 快速开始
 
 ### 1. 环境准备
@@ -165,6 +188,7 @@ Agent 会按以下流程执行：
 | `node scripts/make_placeholder_art.mjs --out assets/examples` | 生成商务占位图 |
 | `node scripts/export_deck_pptx.mjs --slides <目录> --out <deck.pptx>` | **HTML 目录 → 原生可编辑 .pptx** |
 | `python scripts/analyze_layout_lib.py --lib <目录> --out stats.json --sample 6` | 版式库统计分析 |
+| `python scripts/extract_brand.py --pptx <公司模板.pptx> --out brand.json [--assets-out assets/brand]` | 从公司 .pptx 提取品牌色/字体/logo，套用公司风格 |
 
 ## 📐 设计规范
 

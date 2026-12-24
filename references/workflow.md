@@ -80,6 +80,17 @@
 2. **HTML 预览** —— 页面 HTML 或 `make_preview_index.mjs` 生成的预览索引页（浏览器查看）
 3. **一句话说明** —— 交付文件路径 + 页数 + 风格，如「已生成 10 页商务蓝 PPT，见 out/deck.pptx，可在浏览器打开 out/preview/index.html 预览」
 
+## 6. 公司模板 / 品牌元素
+
+用户有公司 .pptx 模板时，**不要**尝试直接导入模板文件（HTML→PPTX 路线不读母版）。用提取方式复用品牌元素：
+
+1. 提取：`python scripts/extract_brand.py --pptx "公司模板.pptx" --out brand.json --assets-out assets/brand`
+2. 读取 brand.json：色板（强调色 1-6 等 12 项）、字体（majorFont/minorFont）、logo 图片。
+3. HTML 模板全部改用提取出的色值/字体；logo 用 `<img>` 引用 `assets/brand/` 下的复制件。
+4. 若提取的 logo 是 EMF/WMF（HTML 无法渲染），提醒用户用 --logo 指定 PNG/JPG，或先转 PNG。
+
+用户只有品牌色值、没有模板文件时，直接按色值替换模板中的颜色即可，无需提取。
+
 ## 7. 常见坑（务必避开）
 
 - **别跳过样张确认直接批量做**——用户说「换个风格」时，批量重做的返工成本是样张阶段的 5 倍。
