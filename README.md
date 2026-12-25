@@ -1,5 +1,7 @@
 # PPT Forge
 
+**English** | [中文](README.zh-CN.md)
+
 > Generate professional business presentations with AI — no design skills required.
 
 **PPT Forge** is an AI-agent skill that turns a plain-language brief (topic, page count, style) into a polished, fully **editable** PowerPoint deck. It follows a proven workflow: **HTML mockups first → one-click export to native .pptx** — so you can preview in a browser and edit everything in PowerPoint/WPS.
@@ -263,6 +265,8 @@ This skill is developed and maintained by **Beijing GaiaCheery Information & Tec
 ![Company](assets/company-logo.png)
 
 ## 📜 Credits & license
+
+**English** | [中文](README.zh-CN.md)
 
 - The HTML → PPTX conversion engine is vendored from [**huashu-design**](https://github.com/alchaincyf/huashu-design) by alchaincyf (**MIT License**). Copyright notice preserved in `scripts/`.
 - This skill itself is provided under the **MIT License**. See [`LICENSE`](LICENSE).

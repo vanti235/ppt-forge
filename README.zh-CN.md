@@ -1,5 +1,7 @@
 # PPT Forge
 
+[English](README.md) | **中文**
+
 > 用 AI 快速生成专业商务 PPT，无需设计功底。
 
 **PPT Forge** 是一个 AI Agent 技能，把一句需求（主题、页数、风格）变成一份专业、**完全可编辑**的 PowerPoint 成品。核心路径与花叔 Design 项目一致：**先做 HTML 演示版 → 一键导出原生可编辑 .pptx**——浏览器里先看效果，PowerPoint/WPS 里改文字、调颜色、换图片，全都可以直接改。
@@ -261,6 +263,8 @@ ppt-forge/
 ![公司形象](assets/company-logo.png)
 
 ## 📜 版权与许可
+
+[English](README.md) | **中文**
 
 - HTML → PPTX 转换引擎 vendored 自 [**花叔 huashu-design**](https://github.com/alchaincyf/huashu-design)（作者 alchaincyf，**MIT 许可**），署名保留在 `scripts/` 中。
 - 本技能以 **MIT 许可** 提供，详见 [`LICENSE`](LICENSE)。
